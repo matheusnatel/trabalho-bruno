@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Educacional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="quiz-container">
+        <!-- Formulário inicial -->
+        <form id="start-form">
+            <h1>Bem-vindo ao Quiz!</h1>
+
+            <!-- Campo para o nome do estudante -->
+            <label for="name">Nome:</label>
+            <input type="text" id="name" name="name" required>
+
+            <!-- Seleção da série -->
+            <label for="serie">Série:</label>
+            <select id="serie" name="serie" required>
+                <option value="">Selecione</option>
+                <option value="9ano">9° Ano</option>
+                <option value="3serie">3° Ano</option>
+            </select>
+
+            <!-- Seleção da disciplina -->
+            <label for="disciplina">Disciplina:</label>
+            <select id="disciplina" name="disciplina" required>
+                <option value="">Selecione</option>
+                <option value="matematica">Matemática</option>
+                <option value="portugues">Português</option>
+            </select>
+
+            <!-- Botão para iniciar o quiz -->
+            <button type="submit">Iniciar</button>
+        </form>
+
+        <!-- Área do quiz (perguntas) -->
+        <div id="quiz" style="display: none;">
+            <h2 id="question-text"></h2>
+            <div id="answers"></div>
+            <button id="next-button" style="display: none;">Próxima</button>
+        </div>
+
+        <!-- Barra de progresso -->
+        <div id="progress-bar">
+            <div id="progress"></div>
+        </div>
+
+        <!-- Resultado final -->
+        <div id="result" style="display: none;"></div>
+    </div>
+
+    <!-- Script do jogo -->
+    <script src="script.js"></script>
+</body>
+</html>
